@@ -1,5 +1,4 @@
-[Uploading Norvance Ltd — сайт.html…]()
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
